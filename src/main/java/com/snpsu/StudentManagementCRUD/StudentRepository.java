@@ -1,0 +1,9 @@
+package com.snpsu.StudentManagementCRUD;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+//jpa helps to connect to the Database & perform operations
+// It helps with lots of built-in methods that are for used for CRUD Operations
+public interface StudentRepository extends JpaRepository<Student ,Long> {
+
+}
